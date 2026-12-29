@@ -4,6 +4,14 @@
 
 我把这三个问题做成了三个 Skill。挑一个感兴趣的，准备好数据，把下面对应的提示词发给 Agent，就能生成一份用浏览器打开的互动网页。
 
+## 使用与分享
+
+个人非商业使用免费，可以学习、修改和分享。转发 Skill 时请保留包内的 `LICENSE.md`，修改版请注明改动。公开晒报告时，可以直接复制下面这行署名。
+
+> 使用陈困困（I-am-yoyo-chen）的年终报告 Skills 制作 · https://github.com/I-am-yoyo-chen/year-in-review-skills
+
+售卖、付费分发、收费代做或商业推广前，请通过[作者主页](https://github.com/I-am-yoyo-chen)联系并取得书面授权。详见[非商业使用许可](./LICENSE.md)。
+
 ## 开始前
 
 我用的是 **ZCode + GLM 5.4**。你也可以用其他能读写本地文件、运行 Python 的 Agent。
